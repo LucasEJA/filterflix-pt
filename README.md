@@ -1,16 +1,48 @@
-# React + Vite
+# FilterFlix - Editor de Filtros de Fotos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Replica de Aplicación móvil - FilterFlix (construida en React, Vite y Tailwind CSS)
 
-Currently, two official plugins are available:
+## Instalación y Uso
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+```bash
+# Clonar el repositorio
+git clone <url-repositorio>
+cd filterflix-pt
 
-## React Compiler
+# Instalar dependencias
+npm install
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+# Ejecutar en modo desarrollo
+npm run dev
 
-## Expanding the ESLint configuration
+# Compilar para producción (opcional)
+npm run build
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+# Previsualizar build de producción (opcional)
+npm run preview
+```
+
+La aplicación estará disponible en `http://localhost:5173`
+
+## Tecnologías
+
+- **React 19** - Framework UI
+- **Vite 7** - Build tool ultrarrápido
+- **Tailwind CSS 3** - Styling utilitario
+- **React Router DOM 6** - Navegación SPA
+- **React Icons** - Iconos Material Design
+- **React Toastify** - Notificaciones toast
+
+## Estructura del Proyecto
+
+```
+src/
+├── components/
+│   ├── ui/             # Componentes reutilizables
+│   ├── editor/         # Componentes del editor
+│   └── onboarding/     # Componentes de bienvenida
+├── context/            # Estado global (EditorContext)
+├── data/               # Datos JSON (filters.json)
+├── pages/              # Páginas principales
+└── routes/             # Configuración de rutas
+```
