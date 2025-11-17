@@ -2,6 +2,56 @@
 
 Replica de Aplicación móvil - FilterFlix (construida en React, Vite y Tailwind CSS)
 
+## Imágenes de referencia
+
+### Pantalla de Onboarding
+<table>
+  <tr>
+    <td align="center"><b>Original</b></td>
+    <td align="center"><b>Réplica</b></td>
+  </tr>
+  <tr>
+    <td><img src="test-img/original-1.jpeg" width="300"/></td>
+    <td><img src="test-img/prueba-1.png" width="300"/></td>
+  </tr>
+</table>
+
+### Editor de Filtros
+<table>
+  <tr>
+    <td align="center"><b>Original</b></td>
+    <td align="center"><b>Réplica</b></td>
+  </tr>
+  <tr>
+    <td><img src="test-img/original-2.jpeg" width="300"/></td>
+    <td><img src="test-img/prueba-2.png" width="300"/></td>
+  </tr>
+</table>
+
+### Panel de Ajustes
+<table>
+  <tr>
+    <td align="center"><b>Original</b></td>
+    <td align="center"><b>Réplica</b></td>
+  </tr>
+  <tr>
+    <td><img src="test-img/original-3.jpeg" width="300"/></td>
+    <td><img src="test-img/prueba-3.png" width="300"/></td>
+  </tr>
+</table>
+
+### Modal de Exportación
+<table>
+  <tr>
+    <td align="center"><b>Original</b></td>
+    <td align="center"><b>Réplica</b></td>
+  </tr>
+  <tr>
+    <td><img src="test-img/original-4.jpeg" width="300"/></td>
+    <td><img src="test-img/prueba-4.png" width="300"/></td>
+  </tr>
+</table>
+
 ## Instalación y Uso
 
 ```bash
